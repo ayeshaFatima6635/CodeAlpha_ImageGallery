@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header class="hero">
+    <div class="hero-content">
+        <p class="hero-small">WELCOME TO THE FUTURE</p>
+
+        <h1>Technology Gallery</h1>
+
+        <p class="hero-text">
+            Explore the world of modern technology, innovation,
+            gaming, AI and digital creativity.
+        </p>
+
+        <button class="hero-button">Explore Gallery</button>
+    </div>
+</header>
+    <section class="category-buttos">
+        <button class="filter-button active">All</button>
+        <button class="filter-button">Laptops</button>
+        <button class="filter-button">PC Builds</button>
+        <button class="filter-button">Gaming</button>
+        <button class="filter-button">Components</button>
+        <button class="filter-button">Programming</button>
+        <button class="filter-button">AI & Robotics</button>
+        <button class="filter-button">Cybersecurity</button>
+    </section>
+    <div class="search-container">
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search technology..."
+    >
+
+    <button id="searchButton">Search</button>
+</div>
+    <section class="Gallery section">
+       <section class="gallery-section">
+
+    <!-- Laptops -->
+    <div class="gallery-item" data-category="laptops">
+        <img src="images/laptop-1.jpg" alt="Laptop">
+    </div>
+
+    <div class="gallery-item" data-category="laptops">
+        <img src="images/laptop-2.jpg" alt="Laptop">
+    </div>
+
+    <div class="gallery-item" data-category="laptops">
+        <img src="images/laptop-3.jpg" alt="Laptop">
+    </div>
+
+    <div class="gallery-item" data-category="laptops">
+        <img src="images/laptop-4.jpg" alt="Laptop">
+    </div>
+
+    <div class="gallery-item" data-category="laptops">
+        <img src="images/laptop-5.jpg" alt="Laptop">
+    </div>
+
+
+    <!-- PC Builds -->
+    <div class="gallery-item" data-category="pc-builds">
+        <img src="images/pc-build-1.jpg" alt="PC Build">
+    </div>
+
+    <div class="gallery-item" data-category="pc-builds">
+        <img src="images/pc-build-2.jpg" alt="PC Build">
+    </div>
+
+    <div class="gallery-item" data-category="pc-builds">
+        <img src="images/pc-build-3.jpg" alt="PC Build">
+    </div>
+
+    <div class="gallery-item" data-category="pc-builds">
+        <img src="images/pc-build-4.jpg" alt="PC Build">
+    </div>
+
+    <div class="gallery-item" data-category="pc-builds">
+        <img src="images/pc-build-5.jpg" alt="PC Build">
+    </div>
+
+
+    <!-- Gaming -->
+    <div class="gallery-item" data-category="gaming">
+        <img src="images/gaming-1.jpg" alt="Gaming">
+    </div>
+
+    <div class="gallery-item" data-category="gaming">
+        <img src="images/gaming-2.jpg" alt="Gaming">
+    </div>
+
+    <div class="gallery-item" data-category="gaming">
+        <img src="images/gaming-3.jpg" alt="Gaming">
+    </div>
+
+    <div class="gallery-item" data-category="gaming">
+        <img src="images/gaming-4.jpg" alt="Gaming">
+    </div>
+
+    <div class="gallery-item" data-category="gaming">
+        <img src="images/gaming-5.jpg" alt="Gaming">
+    </div>
+
+
+    <!-- Components -->
+    <div class="gallery-item" data-category="components">
+        <img src="images/component-1.jpg" alt="Computer Component">
+    </div>
+
+    <div class="gallery-item" data-category="components">
+        <img src="images/component-2.jpg" alt="Computer Component">
+    </div>
+
+    <div class="gallery-item" data-category="components">
+        <img src="images/component-3.jpg" alt="Computer Component">
+    </div>
+
+    <div class="gallery-item" data-category="components">
+        <img src="images/component-4.jpg" alt="Computer Component">
+    </div>
+
+    <div class="gallery-item" data-category="components">
+        <img src="images/component-5.jpg" alt="Computer Component">
+    </div>
+
+
+    <!-- Programming -->
+    <div class="gallery-item" data-category="programming">
+        <img src="images/programming-1.jpg" alt="Programming">
+    </div>
+
+    <div class="gallery-item" data-category="programming">
+        <img src="images/programming-2.jpg" alt="Programming">
+    </div>
+
+    <div class="gallery-item" data-category="programming">
+        <img src="images/programming-3.jpg" alt="Programming">
+    </div>
+
+    <div class="gallery-item" data-category="programming">
+        <img src="images/programming-4.jpg" alt="Programming">
+    </div>
+
+    <div class="gallery-item" data-category="programming">
+        <img src="images/programming-5.jpg" alt="Programming">
+    </div>
+
+
+    <!-- AI & Robotics -->
+    <div class="gallery-item" data-category="ai-robotics">
+        <img src="images/ai-robotics-1.jpg" alt="AI and Robotics">
+    </div>
+
+    <div class="gallery-item" data-category="ai-robotics">
+        <img src="images/ai-robotics-2.jpg" alt="AI and Robotics">
+    </div>
+
+    <div class="gallery-item" data-category="ai-robotics">
+        <img src="images/ai-robotics-3.jpg" alt="AI and Robotics">
+    </div>
+
+    <div class="gallery-item" data-category="ai-robotics">
+        <img src="images/ai-robotics-4.jpg" alt="AI and Robotics">
+    </div>
+
+    <div class="gallery-item" data-category="ai-robotics">
+        <img src="images/ai-robotics-5.jpg" alt="AI and Robotics">
+    </div>
+
+
+    <!-- Cybersecurity -->
+    <div class="gallery-item" data-category="cybersecurity">
+        <img src="images/cybersecurity-1.jpg" alt="Cybersecurity">
+    </div>
+
+    <div class="gallery-item" data-category="cybersecurity">
+        <img src="images/cybersecurity-2.jpg" alt="Cybersecurity">
+    </div>
+
+    <div class="gallery-item" data-category="cybersecurity">
+        <img src="images/cybersecurity-3.jpg" alt="Cybersecurity">
+    </div>
+
+    <div class="gallery-item" data-category="cybersecurity">
+        <img src="images/cybersecurity-4.jpg" alt="Cybersecurity">
+    </div>
+
+    <div class="gallery-item" data-category="cybersecurity">
+        <img src="images/cybersecurity-5.jpg" alt="Cybersecurity">
+    </div>
+
+</section>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
